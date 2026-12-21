@@ -1,0 +1,11 @@
+Build date: 2026-12-21
+Pages: 14
+Unique canonical domain: https://torkamancabinet.ir
+Phone retained from current repository: 09125519254
+Address retained from current repository: استان قم، میدان توحید، خیابان مالک اشتر، بین کوچه ۱۷ و ۱۹
+No fabricated portfolio images added.
+No third-party scripts added.
+No backend form claimed.
+Local file preview fix: Complete. Root-relative asset and navigation URLs converted to file-relative paths.
+Local reference validation: 0 missing href/src targets across 16 HTML documents.
+Stylesheet paths validated for all 14 index.html pages.
