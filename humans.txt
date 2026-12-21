@@ -1,1 +1,10 @@
+/* TEAM */
+Business: کابینت‌سازی ترکمن
+Manager: مهدی ترکمن
+City: قم، ایران
+Website: https://torkamancabinet.ir
 
+/* SITE */
+Language: Persian (fa-IR)
+Direction: RTL
+Architecture: Static multi-page HTML, shared CSS and JavaScript
