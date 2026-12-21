@@ -1,25 +1,37 @@
-
 # کابینت‌سازی ترکمن
 
-> کابینت‌سازی ترکمن، ارائه‌دهنده خدمات
-> طراحی، ساخت و نصب کابینت در شهر قم.
+> کابینت‌سازی ترکمن با مدیریت مهدی ترکمن در شهر قم فعالیت می‌کند و خدمات اندازه‌گیری، ساخت، نصب و تعمیر کابینت فلزی گالوانیزه و MDF را ارائه می‌دهد.
 
-## Business Information
-
-- Business Name: کابینت‌سازی ترکمن
-- Owner: مهدی ترکمن
-- Location: قم، میدان توحید، خیابان مالک اشتر
+## Business information
+- Name: کابینت‌سازی ترکمن
+- Manager: مهدی ترکمن
+- City: قم، ایران
+- Address: استان قم، میدان توحید، خیابان مالک اشتر، بین کوچه ۱۷ و ۱۹
 - Phone: 09125519254
-- Experience: بیش از 30 سال
 - Website: https://torkamancabinet.ir/
+- Experience: بیش از ۳۰ سال سابقه کاری
 
 ## Services
+- اندازه‌گیری محل اجرای کابینت در قم
+- ساخت کابینت فلزی با بدنه گالوانیزه
+- ساخت کابینت MDF
+- نصب و رگلاژ کابینت
+- بررسی و تعمیر کابینت فلزی و MDF
 
-- طراحی کابینت آشپزخانه
-- ساخت کابینت
-- نصب کابینت
-- اجرای پروژه‌های کابینت
+## Service pages
+- https://torkamancabinet.ir/services/metal-cabinet/
+- https://torkamancabinet.ir/services/mdf-cabinet/
+- https://torkamancabinet.ir/services/cabinet-repair/
+- https://torkamancabinet.ir/services/measurement-installation/
+- https://torkamancabinet.ir/pricing/
+- https://torkamancabinet.ir/portfolio/
+- https://torkamancabinet.ir/contact/
 
-## Location
+## Important notes
+- قیمت قطعی بدون مشخص‌شدن ابعاد، متریال و جزئیات سفارش اعلام نمی‌شود.
+- امکان تعمیر کابینت به نوع و میزان آسیب بستگی دارد.
+- تصاویر صفحه نمونه‌کار تنها پس از دریافت و تأیید عکس‌های واقعی پروژه‌ها اضافه می‌شوند.
+- برای مراجعه حضوری یا هماهنگی بازدید، تماس تلفنی قبلی توصیه می‌شود.
 
-Qom, Iran
+## Main topics
+کابینت فلزی گالوانیزه، کابینت MDF، اندازه‌گیری کابینت، نصب کابینت، تعمیر کابینت، کابینت‌سازی در قم.
