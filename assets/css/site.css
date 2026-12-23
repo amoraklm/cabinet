@@ -318,7 +318,6 @@ a {
 
   body.menu-open {
     overflow: hidden;
-    touch-action: none;
   }
 }
 
